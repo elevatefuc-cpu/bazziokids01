@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bazzio Kids </title>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Optional: Font Awesome for social icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-M5Ztq+JbRZ4v..."
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+  <!-- HEADER / NAV -->
+  <header class="header">
+    <div class="container nav">
+      <div class="logo-wrap">
+        <!-- Logo image -->
+        <img src="assets/img/logo.jpeg" alt="Bazzio Kids" class="logo-img" />
+        <span class="logo-text">Bazzio Kids</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button id="menu-toggle" class="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- COVER / HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <!-- Cover image -->
+      <img src="assets/img/cover.jpg" alt="Kids Play Area Cover" />
+    </div>
+    <div class="hero-content container">
+      <h1>Build Their World of Wonder.</h1>
+      <p>Play spaces designed like storybooks, built like real adventure worlds..</p>
+      <a href="#contact" class="btn-primary">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section id="products" class="section">
+    <div class="container">
+      <h2 class="section-title">Our Products</h2>
+      <p class="section-subtitle">Popular play equipment for kids</p>
+
+      <div class="grid">
+        <!-- Product 1 -->
+        <div class="card">
+          <img src="assets/img/product1.jpeg" alt="Product 1" />
+          <h3>Bazzio Kids Study Table</h3>
+          <p>A bright and sturdy kids study table designed for comfortable learning. Features a spacious tabletop, handy bookshelf, smooth finish, and child-friendly height. Perfect for reading, writing, and daily study time..</p>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="card">
+          <img src="assets/img/table.png" alt="Product 2" />
+          <h3>Bazzio Smart Kidney Table</h3>
+          <p>SA playful kidney-shaped activity table designed for group learning. The smooth red tabletop with a strong metallic edge gives extra durability for classrooms. Perfect for reading, drawing, and teacher interaction. Comfortable seating space helps children learn together with joy..</p>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="card">
+          <img src="assets/img/toy.jfif" alt="Product 3" />
+          <h3>ToyTown Library</h3>
+          <p>A charming kids storage cabinet designed like a mini house. Front-facing book shelves, toy cubbies, and cute arched doors help kids explore and keep their space tidy with joy..</p>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="card">
+          <img src="assets/img/indoor.jpg" alt="Product 4" />
+          <h3>Indoor Soft Play</h3>
+          <p>Soft flooring and modular play units for indoors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS / GALLERY SECTION -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Completed Projects</h2>
+      <p class="section-subtitle">Some of our recent installations</p>
+
+      <div class="grid">
+        <div class="card card-image-only">
+          <img src="assets/img/project1.jpg" alt="Project 1" />
+        </div>
+        <div class="card card-image-only">
+          <img src="assets/img/project2.jpg" alt="Project 2" />
+        </div>
+        <div class="card card-image-only">
+          <img src="assets/img/project3.png" alt="Project 3" />
+        </div>
+        <div class="card card-image-only">
+          <img src="assets/img/project4.png" alt="Project 4" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section">
+    <div class="container contact-wrap">
+      <div class="contact-info">
+        <h2 class="section-title">Contact Us</h2>
+        <p>Reach us directly on WhatsApp or through our social media pages.</p>
+
+        <ul class="contact-list">
+          <li><strong>Phone / WhatsApp:</strong> +91 81388 66108</li>
+          <li><strong>Email:</strong> bazziokids@gmail.com</li>
+          <li><strong>Location:</strong> Bengaluru & Kerala, India</li>
+        </ul>
+
+        <div class="social-links">
+          <!-- WhatsApp -->
+          <a
+            href="https://wa.me/918138866108"
+            target="_blank"
+            class="social-btn whatsapp"
+          >
+            <i class="fab fa-whatsapp"></i> WhatsApp
+          </a>
+
+          <!-- Instagram -->
+          <a
+            href="https://www.instagram.com/bazzio_kids?igsh=dWltZXE2Ynd0djVs"
+            target="_blank"
+            class="social-btn instagram"
+          >
+            <i class="fab fa-instagram"></i> Instagram
+          </a>
+
+          <!-- Facebook -->
+          <a
+            href="https://www.facebook.com/share/17WYTMwjb6/"
+            target="_blank"
+            class="social-btn facebook"
+          >
+            <i class="fab fa-facebook-f"></i> Facebook
+          </a>
+        </div>
+      </div>
+
+      <!-- Simple contact form (static) -->
+      <form class="contact-form" onsubmit="return false;">
+        <h3>Send a Message</h3>
+        <label>
+          Name
+          <input type="text" placeholder="Your name" required />
+        </label>
+        <label>
+          Phone / Email
+          <input type="text" placeholder="Your contact" required />
+        </label>
+        <label>
+          Message
+          <textarea rows="4" placeholder="Type your message..." required></textarea>
+        </label>
+        <button class="btn-primary" type="submit">Send </button>
+        <p class="note"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a
+    href="https://wa.me/91 81388 66108"
+    target="_blank"
+    class="floating-whatsapp"
+    aria-label="Chat on WhatsApp"
+  >
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Bazzio Kids . All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Main JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
